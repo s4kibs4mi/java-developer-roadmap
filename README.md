@@ -3,7 +3,7 @@
 > 🎓 **Following this roadmap to learn Java and backend engineering?**  
 > Continue with structured courses, projects, and guided learning on **[Tarkev →](https://tarkev.com/courses?lang=en&roadmap=backend-engineering&utm_source=github&utm_medium=java-developer-roadmap&utm_campaign=backend-roadmap)**
 
-> Roadmap to becoming a [Java](https://g.co/kgs/bzeRda) developer in 2026:
+> Roadmap to becoming a [Java](https://g.co/kgs/bzeRda) developer in 2027:
 
 Below you can find a chart demonstrating the paths that you can take and the libraries that you would want to learn to
 become a Java developer. I made this chart as a tip for everyone who asks me, "What should I learn next as a Java
@@ -68,6 +68,10 @@ It is to understand **how production backend systems are designed, built, operat
 
 👉 **[Explore the Backend Engineering Roadmap →](https://tarkev.com/courses?lang=en&roadmap=backend-engineering&utm_source=github&utm_medium=java-developer-roadmap&utm_campaign=backend-roadmap)**
 
+### Practice on Real Databases
+
+The Tarkev courses have you build backends against real databases. While you work through them, use **[Rida](https://rida.suberahq.com?utm_source=github&utm_medium=java-developer-roadmap&utm_campaign=edition-2027)** to browse your tables, write and save queries, and check what your code actually wrote. It is open source (Apache-2.0).
+
 > **The GitHub roadmap shows you what to learn. Tarkev helps you learn it step by step.**
 
 ## Resources
@@ -129,6 +133,9 @@ It is to understand **how production backend systems are designed, built, operat
       - [InfluxDB](https://www.influxdata.com/)
       - [CouchDB](http://couchdb.apache.org/)
       - [Weaviate](https://weaviate.io)
+
+   5. Database Clients
+      - [Rida](https://rida.suberahq.com?utm_source=github&utm_medium=java-developer-roadmap&utm_campaign=edition-2027) - AI-native, keyboard-first desktop client for PostgreSQL, MySQL, MariaDB, SQL Server, ClickHouse, MongoDB, Redis, Weaviate and SQLite
 
 6. ORMs
 
