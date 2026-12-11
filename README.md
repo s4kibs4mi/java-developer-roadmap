@@ -25,7 +25,337 @@ If you like this project or are using it to learn, please give it a star. Thanks
 
 ## Roadmap
 
-![Roadmap](java-developer-roadmap.png)
+🟨 Personal must know &nbsp; 🟧 Good to know &nbsp; ⬜ Possibilities
+
+```mermaid
+flowchart TD
+    classDef stage fill:#1f2937,stroke:#1f2937,color:#ffffff,font-weight:bold
+    classDef must fill:#ffff66,stroke:#333333,color:#000000
+    classDef good fill:#ffcc99,stroke:#333333,color:#000000
+    classDef maybe fill:#cccccc,stroke:#333333,color:#000000
+    classDef topic fill:#ffffff,stroke:#999999,color:#000000
+    classDef endpoint fill:#ffffcc,stroke:#333333,color:#000000,font-weight:bold
+    classDef group fill:#f8fafc,stroke:#cbd5e1,color:#0f172a
+
+    start(["Java Developer in 2027"]):::endpoint
+
+    subgraph g1[" "]
+        direction LR
+        s1["1. Learn the Prerequisites"]:::stage
+        s1_Java["Java"]:::must
+        s1_Java_Java_CLI["Java CLI"]:::topic
+        s1_Java_Variables_constants_types_br_functions_packages["Variables, constants, types,<br/>functions, packages"]:::topic
+        s1_Java_Arrays_ArrayList["Arrays & ArrayList"]:::topic
+        s1_Java_References_classes_methods["References, classes, methods"]:::topic
+        s1_Java_Interfaces["Interfaces"]:::topic
+        s1_Java_Threads["Threads"]:::topic
+        s1_Java_Exception_handling["Exception handling"]:::topic
+        s1_Java_Virtual_threads["Virtual threads"]:::topic
+        s1_Gradle_Maven["Gradle / Maven"]:::must
+        s1_Gradle_Maven_Dependency_management["Dependency management"]:::topic
+        s1_Gradle_Maven_Semantic_versioning["Semantic versioning"]:::topic
+        s1_Gradle_Maven_Versions_scripts_repositories["Versions, scripts, repositories"]:::topic
+        s1_SQL_fundamentals["SQL fundamentals"]:::must
+        s1_SQL_fundamentals_Basic_SQL_syntax["Basic SQL syntax"]:::topic
+        s1 --- s1_Java
+        s1_Java --- s1_Java_Java_CLI
+        s1_Java --- s1_Java_Variables_constants_types_br_functions_packages
+        s1_Java --- s1_Java_Arrays_ArrayList
+        s1_Java --- s1_Java_References_classes_methods
+        s1_Java --- s1_Java_Interfaces
+        s1_Java --- s1_Java_Threads
+        s1_Java --- s1_Java_Exception_handling
+        s1_Java --- s1_Java_Virtual_threads
+        s1 --- s1_Gradle_Maven
+        s1_Gradle_Maven --- s1_Gradle_Maven_Dependency_management
+        s1_Gradle_Maven --- s1_Gradle_Maven_Semantic_versioning
+        s1_Gradle_Maven --- s1_Gradle_Maven_Versions_scripts_repositories
+        s1 --- s1_SQL_fundamentals
+        s1_SQL_fundamentals --- s1_SQL_fundamentals_Basic_SQL_syntax
+    end
+
+    subgraph g2[" "]
+        direction LR
+        s2["2. General Development Skills"]:::stage
+        s2_Git["Git"]:::topic
+        s2_HTTP_HTTPS["HTTP / HTTPS"]:::topic
+        s2_Data_structures_algorithms["Data structures & algorithms"]:::topic
+        s2_Scrum_Kanban_etc["Scrum, Kanban, etc."]:::topic
+        s2_Basic_auth_OAuth_JWT["Basic auth, OAuth, JWT"]:::topic
+        s2_SOLID_YAGNI_KISS_DRY["SOLID, YAGNI, KISS, DRY"]:::topic
+        s2 --- s2_Git
+        s2 --- s2_HTTP_HTTPS
+        s2 --- s2_Data_structures_algorithms
+        s2 --- s2_Scrum_Kanban_etc
+        s2 --- s2_Basic_auth_OAuth_JWT
+        s2 --- s2_SOLID_YAGNI_KISS_DRY
+    end
+
+    subgraph g3[" "]
+        direction LR
+        s3["3. CLI"]:::stage
+        s3_JCommander["JCommander"]:::must
+        s3_airline["airline"]:::good
+        s3 --- s3_JCommander
+        s3 --- s3_airline
+    end
+
+    subgraph g4[" "]
+        direction LR
+        s4["4. Web Frameworks + Routers"]:::stage
+        s4_Spring["Spring"]:::must
+        s4_Helidon["Helidon"]:::must
+        s4_Spark["Spark"]:::good
+        s4_Dropwizard["Dropwizard"]:::good
+        s4_NanoHTTPD["NanoHTTPD"]:::good
+        s4 --- s4_Spring
+        s4 --- s4_Helidon
+        s4 --- s4_Spark
+        s4 --- s4_Dropwizard
+        s4 --- s4_NanoHTTPD
+    end
+
+    subgraph g5[" "]
+        direction LR
+        s5["5. Databases"]:::stage
+        s5_Relational["Relational"]:::must
+        s5_Relational_PostgreSQL["PostgreSQL"]:::must
+        s5_Relational_SQL_Server["SQL Server"]:::good
+        s5_Relational_MySQL["MySQL"]:::good
+        s5_Relational_MariaDB["MariaDB"]:::maybe
+        s5_Cloud_Databases["Cloud Databases"]:::good
+        s5_Cloud_Databases_Azure_CosmosDB["Azure CosmosDB"]:::must
+        s5_Cloud_Databases_Amazon_DynamoDB["Amazon DynamoDB"]:::good
+        s5_Search_Engines["Search Engines"]:::good
+        s5_Search_Engines_Elasticsearch["Elasticsearch"]:::must
+        s5_Search_Engines_OpenSearch["OpenSearch"]:::good
+        s5_Search_Engines_Algolia["Algolia"]:::maybe
+        s5_NoSQL["NoSQL"]:::good
+        s5_NoSQL_MongoDB["MongoDB"]:::must
+        s5_NoSQL_Redis["Redis"]:::must
+        s5_NoSQL_Apache_Cassandra["Apache Cassandra"]:::must
+        s5_NoSQL_Weaviate["Weaviate"]:::must
+        s5_NoSQL_ClickHouse["ClickHouse"]:::good
+        s5_NoSQL_InfluxDB["InfluxDB"]:::good
+        s5_NoSQL_CouchDB["CouchDB"]:::maybe
+        s5_Database_Clients["Database Clients"]:::good
+        s5_Database_Clients_Rida["Rida"]:::good
+        s5 --- s5_Relational
+        s5_Relational --- s5_Relational_PostgreSQL
+        s5_Relational --- s5_Relational_SQL_Server
+        s5_Relational --- s5_Relational_MySQL
+        s5_Relational --- s5_Relational_MariaDB
+        s5 --- s5_Cloud_Databases
+        s5_Cloud_Databases --- s5_Cloud_Databases_Azure_CosmosDB
+        s5_Cloud_Databases --- s5_Cloud_Databases_Amazon_DynamoDB
+        s5 --- s5_Search_Engines
+        s5_Search_Engines --- s5_Search_Engines_Elasticsearch
+        s5_Search_Engines --- s5_Search_Engines_OpenSearch
+        s5_Search_Engines --- s5_Search_Engines_Algolia
+        s5 --- s5_NoSQL
+        s5_NoSQL --- s5_NoSQL_MongoDB
+        s5_NoSQL --- s5_NoSQL_Redis
+        s5_NoSQL --- s5_NoSQL_Apache_Cassandra
+        s5_NoSQL --- s5_NoSQL_Weaviate
+        s5_NoSQL --- s5_NoSQL_ClickHouse
+        s5_NoSQL --- s5_NoSQL_InfluxDB
+        s5_NoSQL --- s5_NoSQL_CouchDB
+        s5 --- s5_Database_Clients
+        s5_Database_Clients --- s5_Database_Clients_Rida
+    end
+
+    subgraph g6[" "]
+        direction LR
+        s6["6. ORMs"]:::stage
+        s6_Hibernate["Hibernate"]:::must
+        s6_Ebean["Ebean"]:::good
+        s6 --- s6_Hibernate
+        s6 --- s6_Ebean
+    end
+
+    subgraph g7[" "]
+        direction LR
+        s7["7. Caching"]:::stage
+        s7_Caffeine["Caffeine"]:::must
+        s7_Distributed_Cache["Distributed Cache"]:::must
+        s7_Distributed_Cache_Java_Redis["Java-Redis"]:::must
+        s7_Distributed_Cache_Java_Memcached["Java-Memcached"]:::good
+        s7 --- s7_Caffeine
+        s7 --- s7_Distributed_Cache
+        s7_Distributed_Cache --- s7_Distributed_Cache_Java_Redis
+        s7_Distributed_Cache --- s7_Distributed_Cache_Java_Memcached
+    end
+
+    subgraph g8[" "]
+        direction LR
+        s8["8. Logging"]:::stage
+        s8_Log_Frameworks["Log Frameworks"]:::must
+        s8_Log_Frameworks_log4j["log4j"]:::must
+        s8_Log_Frameworks_TinyLog["TinyLog"]:::good
+        s8_Log_Frameworks_Zap["Zap"]:::maybe
+        s8_Log_Management_System["Log Management System"]:::good
+        s8_Log_Management_System_ELK_Stack["ELK Stack"]:::must
+        s8_Log_Management_System_Sentry_io["Sentry.io"]:::good
+        s8_Log_Management_System_Loggly["Loggly"]:::maybe
+        s8 --- s8_Log_Frameworks
+        s8_Log_Frameworks --- s8_Log_Frameworks_log4j
+        s8_Log_Frameworks --- s8_Log_Frameworks_TinyLog
+        s8_Log_Frameworks --- s8_Log_Frameworks_Zap
+        s8 --- s8_Log_Management_System
+        s8_Log_Management_System --- s8_Log_Management_System_ELK_Stack
+        s8_Log_Management_System --- s8_Log_Management_System_Sentry_io
+        s8_Log_Management_System --- s8_Log_Management_System_Loggly
+    end
+
+    subgraph g9[" "]
+        direction LR
+        s9["9. Real-Time Communication"]:::stage
+        s9_Atmosphere["Atmosphere"]:::must
+        s9_Webbit["Webbit"]:::must
+        s9 --- s9_Atmosphere
+        s9 --- s9_Webbit
+    end
+
+    subgraph g10[" "]
+        direction LR
+        s10["10. API Clients"]:::stage
+        s10_REST["REST"]:::must
+        s10_REST_OkHttp["OkHttp"]:::must
+        s10_REST_Retrofit["Retrofit"]:::good
+        s10_GraphQL["GraphQL"]:::good
+        s10 --- s10_REST
+        s10_REST --- s10_REST_OkHttp
+        s10_REST --- s10_REST_Retrofit
+        s10 --- s10_GraphQL
+    end
+
+    subgraph g11[" "]
+        direction LR
+        s11["11. Good to Know Libraries"]:::stage
+        s11_Bean_Validation["Bean Validation"]:::good
+        s11_Bouncy_Castle["Bouncy Castle"]:::good
+        s11_Gson["Gson"]:::good
+        s11_Apache_Shiro["Apache Shiro"]:::good
+        s11_RxJava["RxJava"]:::good
+        s11 --- s11_Bean_Validation
+        s11 --- s11_Bouncy_Castle
+        s11 --- s11_Gson
+        s11 --- s11_Apache_Shiro
+        s11 --- s11_RxJava
+    end
+
+    subgraph g12[" "]
+        direction LR
+        s12["12. Testing"]:::stage
+        s12_Unit_Testing["Unit Testing"]:::must
+        s12_Unit_Testing_Frameworks["Frameworks"]:::must
+        s12_Unit_Testing_Frameworks_JUnit["JUnit"]:::must
+        s12_Unit_Testing_Frameworks_Citrus_Framework["Citrus Framework"]:::good
+        s12_Unit_Testing_Mocking["Mocking"]:::must
+        s12_Unit_Testing_Mocking_Mockito["Mockito"]:::good
+        s12_Unit_Testing_Assertion["Assertion"]:::must
+        s12_Unit_Testing_Assertion_AssertJ["AssertJ"]:::good
+        s12_Integration_Testing["Integration Testing"]:::good
+        s12_Integration_Testing_WireMock["WireMock"]:::must
+        s12_E2E_Testing["E2E Testing"]:::good
+        s12_E2E_Testing_Testcontainers["Testcontainers"]:::must
+        s12_E2E_Testing_Selenium["Selenium"]:::good
+        s12 --- s12_Unit_Testing
+        s12_Unit_Testing --- s12_Unit_Testing_Frameworks
+        s12_Unit_Testing_Frameworks --- s12_Unit_Testing_Frameworks_JUnit
+        s12_Unit_Testing_Frameworks --- s12_Unit_Testing_Frameworks_Citrus_Framework
+        s12_Unit_Testing --- s12_Unit_Testing_Mocking
+        s12_Unit_Testing_Mocking --- s12_Unit_Testing_Mocking_Mockito
+        s12_Unit_Testing --- s12_Unit_Testing_Assertion
+        s12_Unit_Testing_Assertion --- s12_Unit_Testing_Assertion_AssertJ
+        s12 --- s12_Integration_Testing
+        s12_Integration_Testing --- s12_Integration_Testing_WireMock
+        s12 --- s12_E2E_Testing
+        s12_E2E_Testing --- s12_E2E_Testing_Testcontainers
+        s12_E2E_Testing --- s12_E2E_Testing_Selenium
+    end
+
+    subgraph g13[" "]
+        direction LR
+        s13["13. Task Scheduling"]:::stage
+        s13_cron_utils["cron-utils"]:::must
+        s13_Aurora["Aurora"]:::good
+        s13 --- s13_cron_utils
+        s13 --- s13_Aurora
+    end
+
+    subgraph g14[" "]
+        direction LR
+        s14["14. AI / LLM"]:::stage
+        s14_LangChain4j["LangChain4j"]:::must
+        s14_LangGraph4j["LangGraph4j"]:::must
+        s14 --- s14_LangChain4j
+        s14 --- s14_LangGraph4j
+    end
+
+    subgraph g15[" "]
+        direction LR
+        s15["15. Microservices"]:::stage
+        s15_Message_Broker["Message Broker"]:::must
+        s15_Message_Broker_RabbitMQ["RabbitMQ"]:::must
+        s15_Message_Broker_Apache_Kafka["Apache Kafka"]:::good
+        s15_Message_Broker_ActiveMQ["ActiveMQ"]:::maybe
+        s15_Message_Broker_Apache_Pulsar["Apache Pulsar"]:::maybe
+        s15_Message_Bus["Message Bus"]:::good
+        s15_Message_Bus_MBassador["MBassador"]:::maybe
+        s15_Frameworks["Frameworks"]:::good
+        s15_Frameworks_Apollo["Apollo"]:::must
+        s15_Frameworks_Micronaut["Micronaut"]:::must
+        s15_RPC["RPC"]:::must
+        s15_RPC_Protocol_Buffers["Protocol Buffers"]:::must
+        s15_RPC_gRPC_Java["gRPC-Java"]:::must
+        s15_RPC_Thrift["Thrift"]:::must
+        s15_Workflow_Engine["Workflow Engine"]:::must
+        s15_Workflow_Engine_Temporal["Temporal"]:::must
+        s15 --- s15_Message_Broker
+        s15_Message_Broker --- s15_Message_Broker_RabbitMQ
+        s15_Message_Broker --- s15_Message_Broker_Apache_Kafka
+        s15_Message_Broker --- s15_Message_Broker_ActiveMQ
+        s15_Message_Broker --- s15_Message_Broker_Apache_Pulsar
+        s15 --- s15_Message_Bus
+        s15_Message_Bus --- s15_Message_Bus_MBassador
+        s15 --- s15_Frameworks
+        s15_Frameworks --- s15_Frameworks_Apollo
+        s15_Frameworks --- s15_Frameworks_Micronaut
+        s15 --- s15_RPC
+        s15_RPC --- s15_RPC_Protocol_Buffers
+        s15_RPC --- s15_RPC_gRPC_Java
+        s15_RPC --- s15_RPC_Thrift
+        s15 --- s15_Workflow_Engine
+        s15_Workflow_Engine --- s15_Workflow_Engine_Temporal
+    end
+
+    subgraph g16[" "]
+        direction LR
+        s16["16. Java Patterns"]:::stage
+        s16_Creational["Creational"]:::good
+        s16_Structural["Structural"]:::good
+        s16_Behavioral["Behavioral"]:::good
+        s16_Synchronization["Synchronization"]:::good
+        s16_Concurrency["Concurrency"]:::good
+        s16_Messaging["Messaging"]:::good
+        s16_Stability["Stability"]:::good
+        s16_Lock["Lock"]:::good
+        s16 --- s16_Creational
+        s16 --- s16_Structural
+        s16 --- s16_Behavioral
+        s16 --- s16_Synchronization
+        s16 --- s16_Concurrency
+        s16 --- s16_Messaging
+        s16 --- s16_Stability
+        s16 --- s16_Lock
+    end
+
+    finish(["Keep learning :)"]):::endpoint
+
+    start ==> g1 ==> g2 ==> g3 ==> g4 ==> g5 ==> g6 ==> g7 ==> g8 ==> g9 ==> g10 ==> g11 ==> g12 ==> g13 ==> g14 ==> g15 ==> g16 ==> finish
+    class g1,g2,g3,g4,g5,g6,g7,g8,g9,g10,g11,g12,g13,g14,g15,g16 group
+```
 
 ## 🎓 Learn the Roadmap with Tarkev
 
@@ -257,19 +587,14 @@ Idea from: [Golang Developer Roadmap](https://github.com/Alikhll/golang-develope
 
 ## Contribution
 
-The roadmap is built using [Draw.io](https://www.draw.io/).
-
-The project file can be found at `java-developer-roadmap.xml`.
+The roadmap is a [Mermaid](https://mermaid.js.org/) flowchart written directly in this README, and GitHub renders it for you.
 
 To modify it:
 
-- Open Draw.io
-- Click **Open Existing Diagram**
-- Choose the `xml` file
-- Update the roadmap
-- Export it as PNG with 400% zoom
-- Minify it with [Compressor.io](https://compressor.io/compress)
-- Update the image in the repository
+- Edit the `mermaid` code block in the [Roadmap](#roadmap) section
+- Add a node inside the right section's `subgraph` and connect it with `---` to its parent
+- Mark it with `:::must`, `:::good` or `:::maybe` to match the legend
+- Preview it in the [Mermaid Live Editor](https://mermaid.live/) or in GitHub's Markdown preview
 - Open a pull request
 
 You can also:
