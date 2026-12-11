@@ -33,7 +33,6 @@ flowchart TD
     classDef must fill:#ffff66,stroke:#000000,color:#000000
     classDef good fill:#ffcc99,stroke:#000000,color:#000000
     classDef maybe fill:#cccccc,stroke:#000000,color:#000000
-    classDef text fill:transparent,stroke:transparent,color:#333333
     classDef dot fill:#647687,stroke:#314354,color:#647687
     classDef title fill:transparent,stroke:transparent,color:#000000,font-size:22px
     classDef endpoint fill:#ffffcc,stroke:#000000,color:#000000,font-size:18px
@@ -50,14 +49,14 @@ flowchart TD
     s1 --- s1_Java
     subgraph s1_Java_list[" "]
         direction TB
-        s1_Java_Java_CLI["Java CLI"]:::text
-        s1_Java_Variables_constants_types_br_functions_packages["Variables, constants, types,<br/>functions, packages"]:::text
-        s1_Java_Arrays_ArrayList["Arrays & ArrayList"]:::text
-        s1_Java_References_classes_methods["References, classes, methods"]:::text
-        s1_Java_Interfaces["Interfaces"]:::text
-        s1_Java_Threads["Threads"]:::text
-        s1_Java_Exception_handling["Exception handling"]:::text
-        s1_Java_Virtual_threads["Virtual threads"]:::text
+        s1_Java_Java_CLI["Java CLI"]:::must
+        s1_Java_Variables_constants_types_br_functions_packages["Variables, constants, types,<br/>functions, packages"]:::must
+        s1_Java_Arrays_ArrayList["Arrays & ArrayList"]:::must
+        s1_Java_References_classes_methods["References, classes, methods"]:::must
+        s1_Java_Interfaces["Interfaces"]:::must
+        s1_Java_Threads["Threads"]:::must
+        s1_Java_Exception_handling["Exception handling"]:::must
+        s1_Java_Virtual_threads["Virtual threads"]:::must
         s1_Java_Java_CLI ~~~ s1_Java_Variables_constants_types_br_functions_packages ~~~ s1_Java_Arrays_ArrayList ~~~ s1_Java_References_classes_methods ~~~ s1_Java_Interfaces ~~~ s1_Java_Threads ~~~ s1_Java_Exception_handling ~~~ s1_Java_Virtual_threads
     end
     s1_Java -.- s1_Java_Java_CLI
@@ -65,9 +64,9 @@ flowchart TD
     s1 --- s1_Gradle_Maven
     subgraph s1_Gradle_Maven_list[" "]
         direction TB
-        s1_Gradle_Maven_Dependency_management["Dependency management"]:::text
-        s1_Gradle_Maven_Semantic_versioning["Semantic versioning"]:::text
-        s1_Gradle_Maven_Versions_scripts_repositories["Versions, scripts, repositories"]:::text
+        s1_Gradle_Maven_Dependency_management["Dependency management"]:::must
+        s1_Gradle_Maven_Semantic_versioning["Semantic versioning"]:::must
+        s1_Gradle_Maven_Versions_scripts_repositories["Versions, scripts, repositories"]:::must
         s1_Gradle_Maven_Dependency_management ~~~ s1_Gradle_Maven_Semantic_versioning ~~~ s1_Gradle_Maven_Versions_scripts_repositories
     end
     s1_Gradle_Maven -.- s1_Gradle_Maven_Dependency_management
@@ -75,7 +74,7 @@ flowchart TD
     s1 --- s1_SQL_fundamentals
     subgraph s1_SQL_fundamentals_list[" "]
         direction TB
-        s1_SQL_fundamentals_Basic_SQL_syntax["Basic SQL syntax"]:::text
+        s1_SQL_fundamentals_Basic_SQL_syntax["Basic SQL syntax"]:::must
     end
     s1_SQL_fundamentals -.- s1_SQL_fundamentals_Basic_SQL_syntax
     %% 2. General Development Skills
@@ -83,12 +82,12 @@ flowchart TD
     j1 --- s2
     subgraph s2_list[" "]
         direction TB
-        s2_Git["Git"]:::text
-        s2_HTTP_HTTPS["HTTP / HTTPS"]:::text
-        s2_Data_structures_algorithms["Data structures & algorithms"]:::text
-        s2_Scrum_Kanban_etc["Scrum, Kanban, etc."]:::text
-        s2_Basic_auth_OAuth_JWT["Basic auth, OAuth, JWT"]:::text
-        s2_SOLID_YAGNI_KISS_DRY["SOLID, YAGNI, KISS, DRY"]:::text
+        s2_Git["Git"]:::must
+        s2_HTTP_HTTPS["HTTP / HTTPS"]:::must
+        s2_Data_structures_algorithms["Data structures & algorithms"]:::must
+        s2_Scrum_Kanban_etc["Scrum, Kanban, etc."]:::must
+        s2_Basic_auth_OAuth_JWT["Basic auth, OAuth, JWT"]:::must
+        s2_SOLID_YAGNI_KISS_DRY["SOLID, YAGNI, KISS, DRY"]:::must
         s2_Git ~~~ s2_HTTP_HTTPS ~~~ s2_Data_structures_algorithms ~~~ s2_Scrum_Kanban_etc ~~~ s2_Basic_auth_OAuth_JWT ~~~ s2_SOLID_YAGNI_KISS_DRY
     end
     s2 -.- s2_Git
